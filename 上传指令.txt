@@ -1,0 +1,18 @@
+// 实时预览md文件
+Ctrl+Shift+P 
+Markdown Preview Enhanced: Open Preview to the Side
+
+// md生成静态 html、css文件
+hexo generate
+
+// 查看本地网页  127.0.0.1:4000
+hexo server
+
+// 推送仓库
+hexo deploy
+
+---
+title: 初识c++
+tags: [c++]
+categories: [c++, 初识c++]
+---
